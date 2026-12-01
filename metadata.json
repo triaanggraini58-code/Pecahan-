@@ -1,0 +1,6 @@
+{
+  "name": "Pecahan Pintar 5 — Media Pembelajaran Matematika Kelas 5 SD",
+  "description": "Media pembelajaran interaktif Matematika Kelas 5 SD Bab 3 Bilangan Pecahan lengkap dengan visualisasi arsir pecahan, perbandingan KPK, operasi hitung, kuis otomatis bersuara, leaderboard, dan lencana penghargaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
